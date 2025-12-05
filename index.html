@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <title>Financial Manager Wrapper</title>
     <style>
         /* Reset margins to ensure full screen */
@@ -10,24 +10,21 @@
             margin: 0;
             padding: 0;
             height: 100%;
-            overflow: hidden; /* Hide scrollbars on the wrapper */
+            /* overflow: hidden; <--- REMOVE THIS or Change to auto */
             background-color: #f8f9fa;
         }
-
         /* Make the iframe take up the full screen */
         iframe {
             width: 100%;
             height: 100%;
             border: none;
-            display: block; /* Removes extra space below iframe */
+            display: block; 
         }
     </style>
 </head>
 <body>
-
     <iframe src="https://script.google.com/macros/s/AKfycbx9sJKdfvQL2l3oZDodFDGqnxKyoDoCvKD0zzoAmdlSR_iZ7wUjDndQHsaQPz-hO-FC/exec">
         Your browser does not support inline frames.
     </iframe>
-
 </body>
 </html>
